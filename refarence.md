@@ -1,0 +1,1 @@
+http://blog.ruedap.com/2011/01/30/git-heroku-github-push-secret-value

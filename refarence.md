@@ -1,1 +1,1 @@
-http://blog.ruedap.com/2011/01/30/git-heroku-github-push-secret-value
+[HerokuとGitHubの両方にプッシュする時の秘密にしたい値の扱い](http://blog.ruedap.com/2011/01/30/git-heroku-github-push-secret-value)
